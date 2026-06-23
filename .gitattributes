@@ -1,0 +1,5 @@
+# Скрипты исполняются на Linux — всегда LF, иначе ломается shebang/bash.
+*.sh text eol=lf
+*.conf.example text eol=lf
+*.md text eol=lf
+.gitignore text eol=lf

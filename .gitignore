@@ -1,0 +1,5 @@
+backups/
+*.log
+*.sql
+*.sql.gz
+*.part
